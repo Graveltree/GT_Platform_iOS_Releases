@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "GTPlatform",
-            url: "https://github.com/Graveltree/GT_Platform_iOS_Releases/releases/download/1.0.7/GTPlatform.xcframework.zip",
-            checksum: "e7db33cab9fde8c10da09eb6b3fdefdde6b950b253ce07f66e746d4665dbf19c"
+            url: "https://github.com/Graveltree/GT_Platform_iOS_Releases/releases/download/1.0.9/GTPlatform.xcframework.zip",
+            checksum: "05d3747c081902660ed895d284b6ae6e398959d3a1c10a266b2fa8faa12b305f"
         )
     ]
 )
